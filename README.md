@@ -19,7 +19,7 @@ vigente:
 | Documento | Última reforma incorporada | PDF oficial |
 |---|---|---|
 | Código Fiscal de la Federación | 2026-04-09 | [Descargar PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/CFF.pdf) |
-| Ley Aduanera | 2025-11-19 | [Descargar PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf) |
+| Ley Aduanera | 2026-10-23 | [Descargar PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LAdua.pdf) |
 | Ley Federal de Derechos | 2025-11-07 | [Descargar PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFD.pdf) |
 | Ley Federal de Procedimiento Contencioso Administrativo | 2026-06-09 | [Descargar PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPCA.pdf) |
 | Ley Federal de los Derechos del Contribuyente | 2005-06-23 | [Descargar PDF](https://www.diputados.gob.mx/LeyesBiblio/pdf/LFDC.pdf) |
